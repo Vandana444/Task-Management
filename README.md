@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Task-Management
 
 A task management React app — created with Create React App.  
@@ -106,3 +107,6 @@ Commit your changes: git commit -m "Add new feature"
 Push: git push origin feature/your-feature
 
 Open a Pull Request — I’ll review and merge it!
+=======
+# Task-Management
+>>>>>>> 0eff7e735fe34cbf26e121e9bed0877b9901e9c3
